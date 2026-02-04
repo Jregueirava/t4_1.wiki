@@ -10,7 +10,6 @@
 - **Arquitectura:** MVVM (Model-View-ViewModel).
 
 # ÍNDICE
-# ÍNDICE
 - [1. Introducción](#1-introducción)
 - [2. Requisitos y acceso](#2-requisitos-y-acceso)
 - [3. Pantalla principal: Pedidos](#3-pantalla-principal-pedidos)
