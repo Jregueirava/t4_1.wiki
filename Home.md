@@ -11,7 +11,7 @@
 
 # ÍNDICE
 - [1. Introducción](#1-introducción)
-- [2. Requisitos y acceso](#2-requisito-y-acceso)
+- [2. Requisitos y acceso](#2-requisitos-y-acceso)
 - [3. Pantalla principal: Pedidos](#3-pantalla-principal-pedidos)
 - [4. Crear pedido](#4-crear-pedido)
 - [5. Seleccionar productos](#5-seleccionar-productos)
