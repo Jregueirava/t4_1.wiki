@@ -1,8 +1,10 @@
+<a name="intro"></a>
 ## 1. Introducción
 Bar MVVM es una aplicación para registrar pedidos de forma rápida.
 El usuario puede crear un pedido para una mesa o un cliente, 
 añadir productos con cantidades y consultar un resumen con el total.
 
+<a name="requisitos"></a>
 ## 2. Requisitos y acceso
 Para usar la aplicación:
 
@@ -10,6 +12,7 @@ Para usar la aplicación:
 2. En la pantalla principal verás la lista de pedidos.
 3. Pulsa en  **Nuevo pedido** para crear uno.
 
+<a name="pedidos"></a>
 ## 3. Pantalla principal: Pedidos
 En esta pantalla se muestra una lista de pedidos existentes.
 
@@ -21,6 +24,7 @@ Cada pedido incluye:
 Acción principal:
 - **Nuevo pedido**: abre la pantalla de creación de pedido.
 
+<a name="crear-pedido"></a>
 ## 4. Crear pedido
 En esta pantalla se construye el pedido antes de guardarlo.
 
@@ -35,6 +39,7 @@ Pasos:
 Validaciones:
 - Si falta la mesa/nombre o no hay productos, la app mostrará un mensaje y no permitirá continuar.
 
+<a name="seleccionar-productos"></a>
 ## 5. Seleccionar productos
 
 Aquí se eligen productos y cantidades.
@@ -48,6 +53,7 @@ Cómo funciona:
 Mensajes:
 - Si confirmas sin seleccionar nada, aparece un aviso indicando que debes escoger al menos un producto.
 
+<a name="resumen"></a>
 ## 6. Resumen del pedido
 Muestra el pedido final con:
 
