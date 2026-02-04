@@ -1,7 +1,7 @@
 # Manual de Usuario - Bar MVVM
-**Versión:** 1.0.0
-**Fecha:** 2026-02-04
-**Desarrollado por:** Jesús Regueira Vázquez
+**Versión:** 1.0.0\
+**Fecha:** 2026-02-04\
+**Desarrollado por:** Jesús Regueira Vázquez\
 **Contacto:** jesusregueiravazquez@gmail.com
 ---
 # INFO
