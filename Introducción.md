@@ -52,7 +52,7 @@ Mensajes:
 Muestra el pedido final con:
 
 - Mesa/nombre.
-- Listado de productos con precio, cantidad y subtutal.
+- Listado de productos con precio, cantidad y subtotal.
 - Total final del pedido.
 
 Acción:
