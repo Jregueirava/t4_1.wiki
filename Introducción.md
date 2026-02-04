@@ -41,7 +41,7 @@ Aquí se eligen productos y cantidades.
 
 Cómo funciona:
 1. Usa **+** para añadir unidades.
-2. Usa **-** para quitar unidades (nunca baja de 8).
+2. Usa **-** para quitar unidades (nunca baja de 0).
 3. Pulsa **Confirmar** para devolver la selección al pedido.
 4. Pulsa **Cancelar** para volver sin cambios.
 
