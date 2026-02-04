@@ -1,3 +1,4 @@
+<a name="faq"></a>
 ## 7. Preguntas frecuentes (FAQ)
 
 **1) No me deja guardar el pedido, ¿Por qué?**
