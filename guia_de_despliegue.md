@@ -1,4 +1,4 @@
-# Guía de despliegue (Punto 5) — Bar MVVM
+# Guía de despliegue — Bar MVVM
 
 **Versión:** 1.0.0  
 **Fecha:** 2026-02-04  
