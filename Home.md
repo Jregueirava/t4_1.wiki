@@ -10,11 +10,11 @@
 - **Arquitectura:** MVVM (Model-View-ViewModel).
 
 # ÍNDICE
-- [1. Introducción](#1-introducción)
-- [2. Requisitos y acceso](#2-requisitos-y-acceso)
-- [3. Pantalla principal: Pedidos](#3-pantalla-principal-pedidos)
-- [4. Crear pedido](#4-crear-pedido)
-- [5. Seleccionar productos](#5-seleccionar-productos)
-- [6. Resumen del pedido](#6-resumen-del-pedido)
-- [7. Preguntas frecuentes (FAQ)](#7-preguntas-frecuentes-faq)
+- [1. Introducción](./Introducción#1-introducción)
+- [2. Requisitos y acceso](./Introducción#2-requisitos-y-acceso)
+- [3. Pantalla principal: Pedidos](./Introducción#3-pantalla-principal-pedidos)
+- [4. Crear pedido](./Introducción#4-crear-pedido)
+- [5. Seleccionar productos](./Introducción#5-seleccionar-productos)
+- [6. Resumen del pedido](./Introducción#6-resumen-del-pedido)
+- [7. Preguntas frecuentes (FAQ)](./FAQ#7-preguntas-frecuentes-faq)
 
