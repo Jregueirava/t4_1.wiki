@@ -7,7 +7,7 @@
 ---
 
 ## Punto 1: README.md (Índice y descripción del proyecto)
-!!AÚN NO LO TENÍA HECHO CUANDO LO REVISÉ EN LA HORA DE CLASE¡¡
+!!AÚN NO LO TENÍA HECHO MI COMPAÑERO, CUANDO LO REVISÉ EN LA HORA DE CLASE¡¡
 ### Lo que está bien
 
 ### Lo que se podría mejorar
@@ -49,7 +49,8 @@
 - Podría manejar con botones la navegación entre páginas de la wiki.
 - No menciona el tipo de arquitectura utiliza su app.
 ## Punto 5: Guía de despliegue (Wiki)
-!!AÚN NO LO TENÍA HECHO CUANDO LO REVISÉ EN LA HORA DE CLASE¡¡
+!!AÚN NO LO TENÍA HECHO MI COMPAÑERO, CUANDO LO REVISÉ EN LA HORA DE CLASE¡¡
+
 ### Lo que está bien
 
 ### Lo que se podría mejorar
