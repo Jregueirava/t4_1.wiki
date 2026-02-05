@@ -1,4 +1,4 @@
-# Feedback — Xoel Laago (UD4_Bar_Memoria)
+# Feedback — Xoel Lago (UD4_Bar_Memoria)
 
 **Evaluado por:** Jesús Regueira Vázquez  
 **Fecha:** 2026-02-05  
