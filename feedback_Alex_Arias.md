@@ -7,7 +7,7 @@
 ---
 
 ## Punto 1: README.md (Índice y descripción del proyecto)
-AÚN NO LO HIZO CUANDO LO REVISÉ EN LA HORA DE CLASE
+!!AÚN NO LO TENÍA HECHO CUANDO LO REVISÉ EN LA HORA DE CLASE¡¡
 ### Lo que está bien
 
 ### Lo que se podría mejorar
@@ -29,17 +29,27 @@ AÚN NO LO HIZO CUANDO LO REVISÉ EN LA HORA DE CLASE
 ## Punto 3: Usabilidad y accesibilidad (validaciones, tooltips, SnackBars)
 
 ### Lo que está bien
-
+- Hace uso de ToolTips en los botones de elegir productos y confirmar pedido.
+- Hay un snackbar de validación con un mensaje claro "Añade productos antes de confirmar".
+- Usa el ScaffoldMessenger, que te da un feedback inmediato.
 ### Lo que se podría mejorar
+- Podría añadir un Semantics para añadir accesibilidad.
+- Añadir algún TextField con Form/Validator.
+- Podría añadir duración a las SnackBars.
+- Podría poner algún feedback cuando finalizas una acción correctamente.
 
 ## Punto 4: Manual de usuario (Wiki)
-AÚN NO LO HIZO CUANDO LO REVISÉ EN LA HORA DE CLASE
 ### Lo que está bien
-
+- Tiene una buena estructuración del proyecto, en la que explica las pantallas.
+- Usa un formato visual con emoticonos, destacado en negrita, etc.
+- Explica todas las pantallas típicas de la app, con casos de  uso concretos(inicio, carta, info, etc.).
+- Tiene una breve sección técnica.
 ### Lo que se podría mejorar
-
+- Podría añadir capturas visuales de las pantallas de su app.
+- Podría manejar con botones la navegación entre páginas de la wiki.
+- No menciona el tipo de arquitectura utiliza su app.
 ## Punto 5: Guía de despliegue (Wiki)
-AÚN NO LO HIZO CUANDO LO REVISÉ EN LA HORA DE CLASE
+!!AÚN NO LO TENÍA HECHO CUANDO LO REVISÉ EN LA HORA DE CLASE¡¡
 ### Lo que está bien
 
 ### Lo que se podría mejorar
