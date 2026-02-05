@@ -80,3 +80,10 @@ Ej:
   ```bash
   flutter build windows --release
   flutter
+
+
+
+---
+
+**Evaluado por:** Jesús Regueira Vázquez  
+**Contacto:** [jesusregueiravazquez@gmail.com](mailto:jesusregueiravazquez@gmail.com)
