@@ -2,7 +2,7 @@
 
 **Evaluado por:** Jesús Regueira Vázquez  
 **Fecha:** 2026-02-05  
-**Repositorio evaluado:** https://github.com/xoellaago0/UD4_Bar_Memoria  
+**Repositorio evaluado:** https://github.com/alexariasfernandez/BarValdeorras.git 
 
 ---
 
