@@ -8,13 +8,34 @@
 
 ## Punto 1: README.md (Índice y descripción del proyecto)
 
+### Lo que está bien
+
+### Lo que se podría mejorar
+
+
 ## Punto 2: Documentación del código (dartdoc)
+
+### Lo que está bien
+
+### Lo que se podría mejorar
 
 ## Punto 3: Usabilidad y accesibilidad (validaciones, tooltips, SnackBars)
 
+### Lo que está bien
+
+### Lo que se podría mejorar
+
 ## Punto 4: Manual de usuario (Wiki)
 
+### Lo que está bien
+
+### Lo que se podría mejorar
+
 ## Punto 5: Guía de despliegue (Wiki)
+
+### Lo que está bien
+
+### Lo que se podría mejorar
 
 
 ---
